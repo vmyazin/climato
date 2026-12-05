@@ -900,7 +900,7 @@
     "admin1": "Pwani"
   },
   "158151": {
-    "fetched_at": "2026-11-24T02:37:07.570Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Katumba",
     "country": "Tanzania",
     "admin1": "Mbeya"
@@ -2508,7 +2508,7 @@
     "admin1": "Smolensk Oblast"
   },
   "495136": {
-    "fetched_at": "2026-10-19T06:59:37.543Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Shchukino",
     "country": "Russia",
     "admin1": "Moscow"
@@ -2616,7 +2616,7 @@
     "admin1": "Pskov Oblast"
   },
   "508101": {
-    "fetched_at": "2026-09-18T05:19:20.971Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Podolsk",
     "country": "Russia",
     "admin1": "Moscow Oblast"
@@ -2784,7 +2784,7 @@
     "admin1": "Kabardino-Balkariya Republic"
   },
   "523812": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Mytishchi",
     "country": "Russia",
     "admin1": "Moscow Oblast"
@@ -2856,7 +2856,7 @@
     "admin1": "Krasnodar Krai"
   },
   "542634": {
-    "fetched_at": "2026-10-13T21:34:55.272Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Presnenskiy",
     "country": "Russia",
     "admin1": "Moscow"
@@ -3996,7 +3996,7 @@
     "admin1": "Southern Region"
   },
   "925475": {
-    "fetched_at": "2026-10-11T14:24:35.730Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Mzuzu",
     "country": "Malawi",
     "admin1": "Northern Region"
@@ -4781,7 +4781,7 @@
     "admin1": "Punjab"
   },
   "1167528": {
-    "fetched_at": "2026-09-07T16:06:55.743Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Quetta",
     "country": "Pakistan",
     "admin1": "Balochistan"
@@ -5715,7 +5715,7 @@
     "admin1": "Tamil Nadu"
   },
   "1254360": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Tirupati",
     "country": "India",
     "admin1": "Andhra Pradesh"
@@ -5895,7 +5895,7 @@
     "admin1": "Meghalaya"
   },
   "1256525": {
-    "fetched_at": "2026-10-03T10:41:08.504Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Siliguri",
     "country": "India",
     "admin1": "West Bengal"
@@ -6933,7 +6933,7 @@
     "admin1": "Gujarat"
   },
   "1269321": {
-    "fetched_at": "2026-08-31T08:55:39.184Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Jammu",
     "country": "India",
     "admin1": "Jammu and Kashmir"
@@ -7413,7 +7413,7 @@
     "admin1": "Assam"
   },
   "1272691": {
-    "fetched_at": "2026-08-27T02:16:53.700Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Dhule",
     "country": "India",
     "admin1": "Maharashtra"
@@ -8211,7 +8211,7 @@
     "admin1": "Tripura"
   },
   "1279335": {
-    "fetched_at": "2026-08-30T23:56:54.107Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Adoni",
     "country": "India",
     "admin1": "Andhra Pradesh"
@@ -8701,6 +8701,12 @@
     "name": "Novosibirsk",
     "country": "Russia",
     "admin1": "Novosibirsk Oblast"
+  },
+  "1496990": {
+    "fetched_at": "2026-12-05T11:14:54.510Z",
+    "name": "Novokuznetsk",
+    "country": "Russia",
+    "admin1": "Kemerovo Oblast"
   },
   "1497337": {
     "fetched_at": "2026-09-02T06:28:08.098Z",
@@ -9663,7 +9669,7 @@
     "admin1": "Bangkok"
   },
   "1606250": {
-    "fetched_at": "2026-09-23T01:52:55.411Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Si Racha",
     "country": "Thailand",
     "admin1": "Chon Buri"
@@ -13449,7 +13455,7 @@
     "admin1": "Jiangxi"
   },
   "1805733": {
-    "fetched_at": "2026-08-30T18:50:29.294Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Jinchang",
     "country": "China",
     "admin1": "Gansu"
@@ -22184,7 +22190,7 @@
     "admin1": "Ceará"
   },
   "3395473": {
-    "fetched_at": "2026-10-12T19:24:57.692Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Maracanaú",
     "country": "Brazil",
     "admin1": "Ceará"
@@ -22922,7 +22928,7 @@
     "admin1": "Minas Gerais"
   },
   "3450909": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Rondonópolis",
     "country": "Brazil",
     "admin1": "Mato Grosso"
@@ -23324,7 +23330,7 @@
     "admin1": "São Paulo"
   },
   "3460064": {
-    "fetched_at": "2026-08-30T18:50:29.294Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Jatai",
     "country": "Brazil",
     "admin1": "Goiás"
@@ -24398,7 +24404,7 @@
     "admin1": "Mexico City"
   },
   "3530240": {
-    "fetched_at": "2026-11-02T10:06:00.514Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Córdoba",
     "country": "Mexico",
     "admin1": "Veracruz"
@@ -25706,7 +25712,7 @@
     "admin1": "Ucayali"
   },
   "3693528": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Piura",
     "country": "Peru",
     "admin1": "Piura"
@@ -31788,7 +31794,7 @@
     "admin1": "Al Daayen"
   },
   "13512708": {
-    "fetched_at": "2026-09-05T10:57:03.270Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Nyingchi",
     "country": "China",
     "admin1": "Tibet"
@@ -32066,7 +32072,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-05T02:06:56.105Z",
+    "fetched_at": "2026-12-05T11:14:54.510Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
