@@ -1008,7 +1008,7 @@
     "admin1": "Aleppo Governorate"
   },
   "170654": {
-    "fetched_at": "2026-08-31T08:55:39.184Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Damascus",
     "country": "Syria",
     "admin1": "Damascus Governorate"
@@ -8595,7 +8595,7 @@
     "admin1": "Rajshahi Division"
   },
   "1337248": {
-    "fetched_at": "2026-08-26T13:42:35.788Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Sherpur",
     "country": "Bangladesh",
     "admin1": "Mymensingh Division"
@@ -12651,7 +12651,7 @@
     "admin1": "Shandong"
   },
   "1794806": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Huinong",
     "country": "China",
     "admin1": "Ningxia"
@@ -16275,7 +16275,7 @@
     "admin1": "Heilongjiang"
   },
   "2034714": {
-    "fetched_at": "2026-12-04T10:50:19.039Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Siping",
     "country": "China",
     "admin1": "Jilin"
@@ -20024,7 +20024,7 @@
     "admin1": "Coimbra District"
   },
   "2742032": {
-    "fetched_at": "2026-09-26T05:37:24.830Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Braga",
     "country": "Portugal",
     "admin1": "Braga District"
@@ -22256,7 +22256,7 @@
     "admin1": "Pernambuco"
   },
   "3398269": {
-    "fetched_at": "2026-09-01T15:14:29.458Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Imperatriz",
     "country": "Brazil",
     "admin1": "Maranhão"
@@ -23456,7 +23456,7 @@
     "admin1": "Sergipe"
   },
   "3461109": {
-    "fetched_at": "2026-10-29T09:10:43.730Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Ipiranga",
     "country": "Brazil",
     "admin1": "São Paulo"
@@ -30414,6 +30414,12 @@
     "country": "China",
     "admin1": "Guizhou"
   },
+  "8533870": {
+    "fetched_at": "2026-12-05T02:06:56.105Z",
+    "name": "Saint-Quentin-en-Yvelines",
+    "country": "France",
+    "admin1": "Île-de-France Region"
+  },
   "8535094": {
     "fetched_at": "2026-10-28T00:46:41.076Z",
     "name": "Santana",
@@ -32060,7 +32066,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-04T19:28:53.278Z",
+    "fetched_at": "2026-12-05T02:06:56.105Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
