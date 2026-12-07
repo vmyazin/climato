@@ -948,7 +948,7 @@
     "admin1": "Dodoma"
   },
   "160263": {
-    "fetched_at": "2026-08-29T20:05:52.305Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Dar es Salaam",
     "country": "Tanzania",
     "admin1": "Dar es Salaam Region"
@@ -1734,7 +1734,7 @@
     "admin1": "Amhara"
   },
   "342884": {
-    "fetched_at": "2026-08-30T21:40:12.777Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Bahir Dar",
     "country": "Ethiopia",
     "admin1": "Amhara"
@@ -3426,7 +3426,7 @@
     "admin1": "Dolj"
   },
   "680963": {
-    "fetched_at": "2026-09-13T06:49:09.028Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Constanța",
     "country": "Romania",
     "admin1": "Constanța County"
@@ -3438,7 +3438,7 @@
     "admin1": "Cluj County"
   },
   "683123": {
-    "fetched_at": "2026-08-31T08:55:39.184Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Buzău",
     "country": "Romania",
     "admin1": "Buzău County"
@@ -3630,7 +3630,7 @@
     "admin1": "Cherkasy Oblast"
   },
   "716935": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Nyíregyháza",
     "country": "Hungary",
     "admin1": "Szabolcs-Szatmár-Bereg"
@@ -4134,7 +4134,7 @@
     "admin1": "Mpumalanga"
   },
   "952865": {
-    "fetched_at": "2026-10-20T13:53:02.317Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Springs",
     "country": "South Africa",
     "admin1": "Gauteng"
@@ -8241,7 +8241,7 @@
     "admin1": "Punjab"
   },
   "1279891": {
-    "fetched_at": "2026-08-26T14:31:06.937Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Tengyue",
     "country": "China",
     "admin1": "Yunnan"
@@ -9735,7 +9735,7 @@
     "admin1": "Nakhon Ratchasima"
   },
   "1608534": {
-    "fetched_at": "2026-10-27T00:58:25.103Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Nakhon Pathom",
     "country": "Thailand",
     "admin1": "Nakhon Pathom"
@@ -10359,7 +10359,7 @@
     "admin1": "West Java"
   },
   "1643761": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Grogol",
     "country": "Indonesia",
     "admin1": "Central Java"
@@ -18590,7 +18590,7 @@
     "admin1": "Kayes"
   },
   "2455558": {
-    "fetched_at": "2026-08-30T23:56:54.107Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Kati",
     "country": "Mali",
     "admin1": "Koulikoro"
@@ -19280,7 +19280,7 @@
     "admin1": "Tanger-Tetouan-Al Hoceima"
   },
   "2561668": {
-    "fetched_at": "2026-09-21T19:45:44.866Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Agadir",
     "country": "Morocco",
     "admin1": "Souss-Massa"
@@ -19550,7 +19550,7 @@
     "admin1": "England"
   },
   "2639912": {
-    "fetched_at": "2026-10-16T15:01:05.808Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Preston",
     "country": "United Kingdom",
     "admin1": "England"
@@ -20030,7 +20030,7 @@
     "admin1": "Porto District"
   },
   "2740637": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Coimbra",
     "country": "Portugal",
     "admin1": "Coimbra District"
@@ -24554,7 +24554,7 @@
     "admin1": "Sancti Spíritus Province"
   },
   "3544091": {
-    "fetched_at": "2026-12-06T09:30:52.555Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Pinar del Río",
     "country": "Cuba",
     "admin1": "Provincia de Pinar del Río"
@@ -25796,7 +25796,7 @@
     "admin1": "Ouest"
   },
   "3722286": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Léogâne",
     "country": "Haiti",
     "admin1": "Ouest"
@@ -26036,7 +26036,7 @@
     "admin1": "Valparaiso"
   },
   "3868626": {
-    "fetched_at": "2026-09-01T15:14:29.458Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Valparaíso",
     "country": "Chile",
     "admin1": "Valparaiso"
@@ -26138,7 +26138,7 @@
     "admin1": "Santiago Metropolitan"
   },
   "3882428": {
-    "fetched_at": "2026-08-30T23:56:54.107Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Los Ángeles",
     "country": "Chile",
     "admin1": "Biobio"
@@ -26978,7 +26978,7 @@
     "admin1": "Louisiana"
   },
   "4330145": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Lafayette",
     "country": "United States",
     "admin1": "Louisiana"
@@ -27008,7 +27008,7 @@
     "admin1": "Louisiana"
   },
   "4347778": {
-    "fetched_at": "2026-09-17T10:28:59.390Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Baltimore",
     "country": "United States",
     "admin1": "Maryland"
@@ -31081,7 +31081,7 @@
     "admin1": "England"
   },
   "11785389": {
-    "fetched_at": "2026-08-30T18:50:29.294Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Wah Cantt",
     "country": "Pakistan",
     "admin1": "Punjab"
@@ -31459,7 +31459,7 @@
     "admin1": "Shaanxi"
   },
   "12359313": {
-    "fetched_at": "2026-05-25T03:38:47.998Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Qingyang",
     "country": "China",
     "admin1": "Gansu"
@@ -31674,7 +31674,7 @@
     "admin1": "Kuala Lumpur"
   },
   "13118277": {
-    "fetched_at": "2026-10-28T13:36:22.393Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Bandar Utama",
     "country": "Malaysia",
     "admin1": "Kuala Lumpur"
@@ -32078,7 +32078,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-07T00:43:12.234Z",
+    "fetched_at": "2026-12-07T09:05:55.216Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
