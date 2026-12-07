@@ -792,7 +792,7 @@
     "admin1": "Zanzibar Urban/West"
   },
   "149402": {
-    "fetched_at": "2026-08-30T23:56:54.107Z",
+    "fetched_at": "2026-12-07T23:24:25.977Z",
     "name": "Tunduma",
     "country": "Tanzania",
     "admin1": "Songwe"
@@ -894,7 +894,7 @@
     "admin1": "Kigoma"
   },
   "158027": {
-    "fetched_at": "2026-09-23T01:52:55.411Z",
+    "fetched_at": "2026-12-07T23:24:25.977Z",
     "name": "Kibaha",
     "country": "Tanzania",
     "admin1": "Pwani"
@@ -10011,7 +10011,7 @@
     "admin1": "West Java"
   },
   "1628884": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-07T23:24:25.977Z",
     "name": "Sampit",
     "country": "Indonesia",
     "admin1": "Central Kalimantan"
@@ -15775,7 +15775,7 @@
     "admin1": "South Pyongan"
   },
   "1876124": {
-    "fetched_at": "2026-10-12T09:49:31.320Z",
+    "fetched_at": "2026-12-07T23:24:25.977Z",
     "name": "Kangnyŏng",
     "country": "North Korea",
     "admin1": "South Hwanghae"
@@ -22310,7 +22310,7 @@
     "admin1": "Maranhão"
   },
   "3402429": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-07T23:24:25.977Z",
     "name": "Caucaia",
     "country": "Brazil",
     "admin1": "Ceará"
@@ -24884,7 +24884,7 @@
     "admin1": "León Department"
   },
   "3620381": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-07T23:24:25.977Z",
     "name": "Chinandega",
     "country": "Nicaragua",
     "admin1": "Chinandega Department"
@@ -32078,7 +32078,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-07T09:05:55.216Z",
+    "fetched_at": "2026-12-07T23:24:25.977Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
