@@ -14611,7 +14611,7 @@
     "admin1": "Gyeongsangbuk-do"
   },
   "1847963": {
-    "fetched_at": "2026-10-09T15:36:04.148Z",
+    "fetched_at": "2026-12-11T18:43:17.093Z",
     "name": "Atsugi",
     "country": "Japan",
     "admin1": "Kanagawa"
@@ -21260,7 +21260,7 @@
     "admin1": "Silesia"
   },
   "3099424": {
-    "fetched_at": "2026-10-12T09:49:31.320Z",
+    "fetched_at": "2026-12-11T18:43:17.093Z",
     "name": "Gdynia",
     "country": "Poland",
     "admin1": "Pomerania"
@@ -32078,7 +32078,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-07T23:24:25.977Z",
+    "fetched_at": "2026-12-11T18:43:17.093Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
