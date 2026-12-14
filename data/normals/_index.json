@@ -10653,7 +10653,7 @@
     "admin1": "Taiwan"
   },
   "1668341": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "Taipei",
     "country": "Taiwan",
     "admin1": "Taiwan"
@@ -12705,7 +12705,7 @@
     "admin1": "Hebei"
   },
   "1795565": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "Shenzhen",
     "country": "China",
     "admin1": "Guangdong"
@@ -13035,7 +13035,7 @@
     "admin1": "Guangxi"
   },
   "1799962": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "Nanjing",
     "country": "China",
     "admin1": "Jiangsu"
@@ -22424,7 +22424,7 @@
     "admin1": "Pará"
   },
   "3413829": {
-    "fetched_at": "2026-05-18T23:20:20.640Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "Reykjavik",
     "country": "Iceland",
     "admin1": "Capital Region"
@@ -22526,7 +22526,7 @@
     "admin1": "Buenos Aires"
   },
   "3435910": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "Buenos Aires",
     "country": "Argentina",
     "admin1": "Buenos Aires F.D."
@@ -22808,7 +22808,7 @@
     "admin1": "Rio de Janeiro"
   },
   "3448439": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "São Paulo",
     "country": "Brazil",
     "admin1": "São Paulo"
@@ -26312,7 +26312,7 @@
     "admin1": "Lima region"
   },
   "3936456": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "Lima",
     "country": "Peru",
     "admin1": "Lima Province"
@@ -27842,8 +27842,8 @@
     "admin1": "New York"
   },
   "5128581": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
-    "name": "New York City",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
+    "name": "New York",
     "country": "United States",
     "admin1": "New York"
   },
@@ -32078,7 +32078,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-13T15:03:54.980Z",
+    "fetched_at": "2026-12-14T05:56:07.799Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
