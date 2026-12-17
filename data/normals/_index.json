@@ -816,7 +816,7 @@
     "admin1": "Tabora"
   },
   "149703": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Sumbawanga",
     "country": "Tanzania",
     "admin1": "Rukwa"
@@ -2580,7 +2580,7 @@
     "admin1": "Bashkortostan Republic"
   },
   "500004": {
-    "fetched_at": "2026-08-31T08:55:39.184Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Rybinsk",
     "country": "Russia",
     "admin1": "Yaroslavl Oblast"
@@ -4638,7 +4638,7 @@
     "admin1": "Nakhon Si Thammarat"
   },
   "1152473": {
-    "fetched_at": "2026-10-23T20:40:44.706Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Lampang",
     "country": "Thailand",
     "admin1": "Lampang"
@@ -5283,7 +5283,7 @@
     "admin1": "Chittagong"
   },
   "1199503": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Kafrul",
     "country": "Bangladesh",
     "admin1": "Dhaka Division"
@@ -9207,7 +9207,7 @@
     "admin1": "Thai Nguyen"
   },
   "1566559": {
-    "fetched_at": "2026-12-15T17:05:47.979Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Tay Ninh",
     "country": "Vietnam",
     "admin1": "Tay Ninh"
@@ -9735,7 +9735,7 @@
     "admin1": "Nakhon Ratchasima"
   },
   "1608534": {
-    "fetched_at": "2026-12-15T17:05:47.979Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Nakhon Pathom",
     "country": "Thailand",
     "admin1": "Nakhon Pathom"
@@ -10083,7 +10083,7 @@
     "admin1": "Central Java"
   },
   "1631733": {
-    "fetched_at": "2026-09-05T13:36:47.520Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Pelabuhanratu",
     "country": "Indonesia",
     "admin1": "West Java"
@@ -10467,7 +10467,7 @@
     "admin1": "West Java"
   },
   "1647003": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Cibinong",
     "country": "Indonesia",
     "admin1": "West Java"
@@ -17853,7 +17853,7 @@
     "admin1": "Kwara State"
   },
   "2328684": {
-    "fetched_at": "2026-09-01T18:53:26.101Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Nsukka",
     "country": "Nigeria",
     "admin1": "Enugu State"
@@ -19418,7 +19418,7 @@
     "admin1": "England"
   },
   "2634739": {
-    "fetched_at": "2026-10-11T01:21:14.703Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Warrington",
     "country": "United Kingdom",
     "admin1": "England"
@@ -20330,7 +20330,7 @@
     "admin1": "Baden-Wurttemberg"
   },
   "2831580": {
-    "fetched_at": "2026-12-16T08:10:30.988Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Solingen",
     "country": "Germany",
     "admin1": "North Rhine-Westphalia"
@@ -21080,7 +21080,7 @@
     "admin1": "Fejér"
   },
   "3046446": {
-    "fetched_at": "2026-08-30T23:56:54.107Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Pest",
     "country": "Hungary",
     "admin1": "Budapest"
@@ -23564,7 +23564,7 @@
     "admin1": "Goiás"
   },
   "3462672": {
-    "fetched_at": "2026-12-16T08:10:30.988Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Gama",
     "country": "Brazil",
     "admin1": "Federal District"
@@ -24524,7 +24524,7 @@
     "admin1": "Guerrero"
   },
   "3534599": {
-    "fetched_at": "2026-09-08T06:34:50.984Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Vedado",
     "country": "Cuba",
     "admin1": "Havana"
@@ -24686,7 +24686,7 @@
     "admin1": "New Providence"
   },
   "3583096": {
-    "fetched_at": "2026-08-26T13:42:35.788Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Soyapango",
     "country": "El Salvador",
     "admin1": "San Salvador Department"
@@ -32079,7 +32079,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-16T19:10:23.738Z",
+    "fetched_at": "2026-12-17T01:08:40.417Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
