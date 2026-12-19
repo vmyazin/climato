@@ -4781,7 +4781,7 @@
     "admin1": "Punjab"
   },
   "1166993": {
-    "fetched_at": "2026-09-08T15:23:48.071Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Rawalpindi",
     "country": "Pakistan",
     "admin1": "Punjab"
@@ -11445,7 +11445,7 @@
     "admin1": "Pahang"
   },
   "1732687": {
-    "fetched_at": "2026-12-16T08:10:30.988Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Batu Pahat",
     "country": "Malaysia",
     "admin1": "Johor"
@@ -11643,7 +11643,7 @@
     "admin1": "Selangor"
   },
   "1735166": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Batu Caves",
     "country": "Malaysia",
     "admin1": "Selangor"
@@ -15697,7 +15697,7 @@
     "admin1": "Fukuoka"
   },
   "1864624": {
-    "fetched_at": "2026-09-16T05:22:24.548Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Chigasaki",
     "country": "Japan",
     "admin1": "Kanagawa"
@@ -20066,7 +20066,7 @@
     "admin1": "South Holland"
   },
   "2744114": {
-    "fetched_at": "2026-10-18T06:38:57.763Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Zaanstad",
     "country": "The Netherlands",
     "admin1": "North Holland"
@@ -20498,7 +20498,7 @@
     "admin1": "North Rhine-Westphalia"
   },
   "2869894": {
-    "fetched_at": "2026-09-03T23:34:54.858Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Mönchengladbach",
     "country": "Germany",
     "admin1": "North Rhine-Westphalia"
@@ -21278,7 +21278,7 @@
     "admin1": "Pomerania"
   },
   "3099434": {
-    "fetched_at": "2026-08-07T04:15:16.909Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Gdansk",
     "country": "Poland",
     "admin1": "Pomerania"
@@ -25124,7 +25124,7 @@
     "admin1": "Mérida"
   },
   "3641351": {
-    "fetched_at": "2026-08-26T13:42:35.788Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "El Tigre",
     "country": "Venezuela",
     "admin1": "Anzoátegui"
@@ -29000,7 +29000,7 @@
     "admin1": "Ontario"
   },
   "6075357": {
-    "fetched_at": "2026-12-17T07:49:23.678Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Mississauga",
     "country": "Canada",
     "admin1": "Ontario"
@@ -31800,7 +31800,7 @@
     "admin1": "Shanxi"
   },
   "13512576": {
-    "fetched_at": "2026-12-04T19:28:53.278Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Plano Piloto",
     "country": "Brazil",
     "admin1": "Federal District"
@@ -32091,7 +32091,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-18T15:26:45.938Z",
+    "fetched_at": "2026-12-19T03:09:51.619Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
