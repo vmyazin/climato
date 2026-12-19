@@ -19070,7 +19070,7 @@
     "admin1": "Sicily"
   },
   "2525473": {
-    "fetched_at": "2026-09-04T11:46:49.794Z",
+    "fetched_at": "2026-12-19T15:13:22.404Z",
     "name": "Cagliari",
     "country": "Italy",
     "admin1": "Sardinia"
@@ -25832,7 +25832,7 @@
     "admin1": "Ouest"
   },
   "3728097": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-19T15:13:22.404Z",
     "name": "Les Cayes",
     "country": "Haiti",
     "admin1": "Sud"
@@ -29708,7 +29708,7 @@
     "admin1": "Osaka"
   },
   "6845329": {
-    "fetched_at": "2026-12-17T07:49:23.678Z",
+    "fetched_at": "2026-12-19T15:13:22.404Z",
     "name": "Bang Sue",
     "country": "Thailand",
     "admin1": "Bangkok"
@@ -30889,7 +30889,7 @@
     "admin1": "Dubai"
   },
   "11071484": {
-    "fetched_at": "2026-12-16T19:10:23.738Z",
+    "fetched_at": "2026-12-19T15:13:22.404Z",
     "name": "Latkrabang",
     "country": "Thailand",
     "admin1": "Bangkok"
@@ -32091,7 +32091,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-19T03:09:51.619Z",
+    "fetched_at": "2026-12-19T15:13:22.404Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
