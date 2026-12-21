@@ -3318,7 +3318,7 @@
     "admin1": "Southwest Finland"
   },
   "634963": {
-    "fetched_at": "2026-09-06T05:10:51.076Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Tampere",
     "country": "Finland",
     "admin1": "Pirkanmaa"
@@ -3468,7 +3468,7 @@
     "admin1": "Maramureş"
   },
   "685948": {
-    "fetched_at": "2026-08-31T02:25:05.490Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Bacau",
     "country": "Romania",
     "admin1": "Bacău County"
@@ -4614,7 +4614,7 @@
     "admin1": "Ghazni"
   },
   "1141857": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Gardez",
     "country": "Afghanistan",
     "admin1": "Paktia"
@@ -6687,7 +6687,7 @@
     "admin1": "Tamil Nadu"
   },
   "1265711": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Kulti",
     "country": "India",
     "admin1": "West Bengal"
@@ -10755,7 +10755,7 @@
     "admin1": "Calabarzon"
   },
   "1682812": {
-    "fetched_at": "2026-09-03T11:45:25.488Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Tarlac City",
     "country": "Philippines",
     "admin1": "Central Luzon"
@@ -11349,7 +11349,7 @@
     "admin1": "Central Luzon"
   },
   "1722186": {
-    "fetched_at": "2026-11-06T16:20:24.996Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Butuan",
     "country": "Philippines",
     "admin1": "Caraga"
@@ -14449,7 +14449,7 @@
     "admin1": "Gyeonggi-do"
   },
   "1841066": {
-    "fetched_at": "2026-12-18T15:26:45.938Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Mokpo",
     "country": "South Korea",
     "admin1": "Jeollanam-do"
@@ -17709,7 +17709,7 @@
     "admin1": "Delta"
   },
   "2319480": {
-    "fetched_at": "2026-12-16T19:10:23.738Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Uyo",
     "country": "Nigeria",
     "admin1": "Akwa Ibom State"
@@ -18285,7 +18285,7 @@
     "admin1": "Ogun State"
   },
   "2353099": {
-    "fetched_at": "2026-09-02T11:46:09.269Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Abakaliki",
     "country": "Nigeria",
     "admin1": "Ebonyi State"
@@ -18392,7 +18392,7 @@
     "admin1": "Ombella-M'Poko Prefecture"
   },
   "2389853": {
-    "fetched_at": "2026-08-30T18:50:29.294Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Bangui",
     "country": "Central African Republic",
     "admin1": "Bangui Prefecture"
@@ -20354,7 +20354,7 @@
     "admin1": "North Rhine-Westphalia"
   },
   "2836788": {
-    "fetched_at": "2026-10-21T15:40:01.400Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Schöneberg",
     "country": "Germany",
     "admin1": "State of Berlin"
@@ -23108,7 +23108,7 @@
     "admin1": "São Paulo"
   },
   "3454783": {
-    "fetched_at": "2026-12-06T09:30:52.555Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Patos de Minas",
     "country": "Brazil",
     "admin1": "Minas Gerais"
@@ -23318,7 +23318,7 @@
     "admin1": "Santa Catarina"
   },
   "3459342": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Lagarto",
     "country": "Brazil",
     "admin1": "Sergipe"
@@ -23390,7 +23390,7 @@
     "admin1": "São Paulo"
   },
   "3460523": {
-    "fetched_at": "2026-09-05T01:28:24.657Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Ituiutaba",
     "country": "Brazil",
     "admin1": "Minas Gerais"
@@ -30571,7 +30571,7 @@
     "admin1": "Uttarakhand"
   },
   "8764562": {
-    "fetched_at": "2026-12-15T17:05:47.979Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Diepsloot",
     "country": "South Africa",
     "admin1": "Gauteng"
@@ -30661,7 +30661,7 @@
     "admin1": "Dhaka Division"
   },
   "9871722": {
-    "fetched_at": "2026-12-16T19:10:23.738Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Gia Lâm",
     "country": "Vietnam",
     "admin1": "Hanoi"
@@ -32097,7 +32097,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-21T06:30:46.754Z",
+    "fetched_at": "2026-12-21T16:20:29.512Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
