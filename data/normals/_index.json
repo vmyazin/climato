@@ -1584,7 +1584,7 @@
     "admin1": "Haifa District"
   },
   "295432": {
-    "fetched_at": "2026-09-15T05:51:42.741Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Bet Shemesh",
     "country": "Israel",
     "admin1": "Jerusalem"
@@ -9111,7 +9111,7 @@
     "admin1": "Ho Chi Minh City (HCMC)"
   },
   "1562548": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Vĩnh Yên",
     "country": "Vietnam",
     "admin1": "Phu Tho"
@@ -12543,10 +12543,10 @@
     "admin1": "Gansu"
   },
   "1792947": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Tianjin",
     "country": "China",
-    "admin1": "Tianjin"
+    "admin1": "Tianjin Municipality"
   },
   "1793092": {
     "fetched_at": "2026-08-30T15:07:58.039Z",
@@ -14019,7 +14019,7 @@
     "admin1": "Sichuan"
   },
   "1813344": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Dawukou",
     "country": "China",
     "admin1": "Ningxia"
@@ -14223,7 +14223,7 @@
     "admin1": "Anhui"
   },
   "1816670": {
-    "fetched_at": "2026-12-03T21:52:17.717Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Beijing",
     "country": "China",
     "admin1": "Beijing Municipality"
@@ -18452,7 +18452,7 @@
     "admin1": "Southern Province"
   },
   "2415703": {
-    "fetched_at": "2026-09-22T06:52:30.641Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Siguiri",
     "country": "Guinea",
     "admin1": "Kankan Region"
@@ -22094,7 +22094,7 @@
     "admin1": "Piauí"
   },
   "3387296": {
-    "fetched_at": "2026-09-02T23:36:56.397Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Sobral",
     "country": "Brazil",
     "admin1": "Ceará"
@@ -23336,7 +23336,7 @@
     "admin1": "Minas Gerais"
   },
   "3459712": {
-    "fetched_at": "2026-05-18T14:08:33.613Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Joinville",
     "country": "Brazil",
     "admin1": "Santa Catarina"
@@ -23762,7 +23762,7 @@
     "admin1": "Paraná"
   },
   "3466954": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Cariacica",
     "country": "Brazil",
     "admin1": "Espírito Santo"
@@ -23834,7 +23834,7 @@
     "admin1": "São Paulo"
   },
   "3468376": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Cachoeiro de Itapemirim",
     "country": "Brazil",
     "admin1": "Espírito Santo"
@@ -23858,7 +23858,7 @@
     "admin1": "Santa Catarina"
   },
   "3469058": {
-    "fetched_at": "2026-05-25T03:38:47.998Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Brasília",
     "country": "Brazil",
     "admin1": "Federal District"
@@ -25718,7 +25718,7 @@
     "admin1": "Quindío Department"
   },
   "3691175": {
-    "fetched_at": "2026-10-26T00:46:09.459Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Trujillo",
     "country": "Peru",
     "admin1": "La Libertad"
@@ -26588,7 +26588,7 @@
     "admin1": "Nuevo León"
   },
   "4004330": {
-    "fetched_at": "2026-09-26T00:11:51.051Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Irapuato",
     "country": "Mexico",
     "admin1": "Guanajuato"
@@ -29108,7 +29108,7 @@
     "admin1": "British Columbia"
   },
   "6163012": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Terrebonne",
     "country": "Canada",
     "admin1": "Quebec"
@@ -32097,7 +32097,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-21T16:20:29.512Z",
+    "fetched_at": "2026-12-21T23:18:00.226Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
