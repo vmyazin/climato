@@ -216,7 +216,7 @@
     "admin1": "Basra Governorate"
   },
   "98463": {
-    "fetched_at": "2026-12-23T04:38:04.813Z",
+    "fetched_at": "2026-12-23T18:15:53.414Z",
     "name": "Sulaymaniyah",
     "country": "Iraq",
     "admin1": "Sulaymaniyah Governorate"
@@ -528,13 +528,13 @@
     "admin1": "Alborz Province"
   },
   "124620": {
-    "fetched_at": "2026-10-23T12:59:59.662Z",
+    "fetched_at": "2026-12-23T18:15:53.414Z",
     "name": "Masjed Soleymān",
     "country": "Iran",
     "admin1": "Khuzestan"
   },
   "124665": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-23T18:15:53.414Z",
     "name": "Mashhad",
     "country": "Iran",
     "admin1": "Razavi Khorasan"
@@ -4614,7 +4614,7 @@
     "admin1": "Ghazni"
   },
   "1141857": {
-    "fetched_at": "2026-12-21T16:20:29.512Z",
+    "fetched_at": "2026-12-23T18:15:53.414Z",
     "name": "Gardez",
     "country": "Afghanistan",
     "admin1": "Paktia"
@@ -19556,7 +19556,7 @@
     "admin1": "England"
   },
   "2639577": {
-    "fetched_at": "2026-10-15T00:59:04.069Z",
+    "fetched_at": "2026-12-23T18:15:53.414Z",
     "name": "Reading",
     "country": "United Kingdom",
     "admin1": "England"
@@ -19700,7 +19700,7 @@
     "admin1": "England"
   },
   "2644688": {
-    "fetched_at": "2026-10-14T15:32:55.177Z",
+    "fetched_at": "2026-12-23T18:15:53.414Z",
     "name": "Leeds",
     "country": "United Kingdom",
     "admin1": "England"
@@ -19892,7 +19892,7 @@
     "admin1": "England"
   },
   "2654993": {
-    "fetched_at": "2026-11-23T15:26:23.678Z",
+    "fetched_at": "2026-12-23T18:15:53.414Z",
     "name": "Bradford",
     "country": "United Kingdom",
     "admin1": "England"
