@@ -2280,7 +2280,7 @@
     "admin1": "Riga"
   },
   "461740": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-24T22:14:15.035Z",
     "name": "Zyuzino",
     "country": "Russia",
     "admin1": "Moscow"
@@ -32097,7 +32097,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-24T17:30:44.022Z",
+    "fetched_at": "2026-12-24T22:14:15.035Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
