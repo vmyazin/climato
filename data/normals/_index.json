@@ -78,7 +78,7 @@
     "admin1": "Bay"
   },
   "70225": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-24T17:30:44.022Z",
     "name": "Taiz",
     "country": "Yemen",
     "admin1": "Ta‘izz"
@@ -690,7 +690,7 @@
     "admin1": "Gilan Province"
   },
   "141681": {
-    "fetched_at": "2026-09-18T05:19:20.971Z",
+    "fetched_at": "2026-12-24T17:30:44.022Z",
     "name": "Bandar Abbas",
     "country": "Iran",
     "admin1": "Hormozgan"
@@ -2652,7 +2652,7 @@
     "admin1": "Perm Krai"
   },
   "511510": {
-    "fetched_at": "2026-10-18T01:35:31.983Z",
+    "fetched_at": "2026-12-24T17:30:44.022Z",
     "name": "Novo-Peredelkino",
     "country": "Russia",
     "admin1": "Moscow"
@@ -29732,7 +29732,7 @@
     "admin1": "Bangkok"
   },
   "6925362": {
-    "fetched_at": "2026-09-01T10:33:05.585Z",
+    "fetched_at": "2026-12-24T17:30:44.022Z",
     "name": "Jīroft",
     "country": "Iran",
     "admin1": "Kerman"
@@ -32097,7 +32097,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-24T03:45:15.424Z",
+    "fetched_at": "2026-12-24T17:30:44.022Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
