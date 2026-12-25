@@ -90,7 +90,7 @@
     "admin1": "Amanat Alasimah"
   },
   "74477": {
-    "fetched_at": "2026-09-22T06:52:30.641Z",
+    "fetched_at": "2026-12-25T09:35:03.364Z",
     "name": "Ibb",
     "country": "Yemen",
     "admin1": "Ibb Governorate"
@@ -2466,7 +2466,7 @@
     "admin1": "Komi"
   },
   "487150": {
-    "fetched_at": "2026-09-19T00:42:51.521Z",
+    "fetched_at": "2026-12-25T09:35:03.364Z",
     "name": "Strogino",
     "country": "Russia",
     "admin1": "Moscow"
@@ -3018,7 +3018,7 @@
     "admin1": "Vologda Oblast"
   },
   "569273": {
-    "fetched_at": "2026-10-15T15:20:52.837Z",
+    "fetched_at": "2026-12-25T09:35:03.364Z",
     "name": "Cherëmushki",
     "country": "Russia",
     "admin1": "Moscow"
@@ -14965,7 +14965,7 @@
     "admin1": "Osaka"
   },
   "1853992": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-25T09:35:03.364Z",
     "name": "Onomichi",
     "country": "Japan",
     "admin1": "Hiroshima"
@@ -19964,7 +19964,7 @@
     "admin1": "England"
   },
   "2656194": {
-    "fetched_at": "2026-09-13T01:28:37.523Z",
+    "fetched_at": "2026-12-25T09:35:03.364Z",
     "name": "Basildon",
     "country": "United Kingdom",
     "admin1": "England"
@@ -29354,7 +29354,7 @@
     "admin1": "Moscow"
   },
   "6418220": {
-    "fetched_at": "2026-10-22T17:40:08.767Z",
+    "fetched_at": "2026-12-25T09:35:03.364Z",
     "name": "Orekhovo-Borisovo",
     "country": "Russia",
     "admin1": "Moscow"
@@ -32097,7 +32097,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-24T22:14:15.035Z",
+    "fetched_at": "2026-12-25T09:35:03.364Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
