@@ -395,6 +395,12 @@
     "country": "Saudi Arabia",
     "admin1": "Riyadh Region"
   },
+  "109435": {
+    "fetched_at": "2026-12-28T19:29:30.168Z",
+    "name": "Jubail",
+    "country": "Saudi Arabia",
+    "admin1": "Eastern Province"
+  },
   "110336": {
     "fetched_at": "2026-08-30T10:57:58.788Z",
     "name": "Dammam",
@@ -1012,6 +1018,12 @@
     "name": "Damascus",
     "country": "Syria",
     "admin1": "Damascus Governorate"
+  },
+  "170794": {
+    "fetched_at": "2026-12-28T19:29:30.168Z",
+    "name": "Deir ez-Zor",
+    "country": "Syria",
+    "admin1": "Deir ez-Zor Governorate"
   },
   "173576": {
     "fetched_at": "2026-08-26T16:06:24.321Z",
@@ -21517,6 +21529,12 @@
     "country": "Spain",
     "admin1": "Catalonia"
   },
+  "3121424": {
+    "fetched_at": "2026-12-28T19:29:30.168Z",
+    "name": "Gijón",
+    "country": "Spain",
+    "admin1": "Asturias"
+  },
   "3121437": {
     "fetched_at": "2026-12-18T15:26:45.938Z",
     "name": "Getafe",
@@ -31850,6 +31868,12 @@
   "13535744": {
     "fetched_at": "2026-09-02T21:34:09.419Z",
     "name": "Holosiyiv",
+    "country": "Ukraine",
+    "admin1": "Kyiv City"
+  },
+  "13535745": {
+    "fetched_at": "2026-12-28T19:29:30.168Z",
+    "name": "Pechersk",
     "country": "Ukraine",
     "admin1": "Kyiv City"
   },
