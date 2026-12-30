@@ -84,7 +84,7 @@
     "admin1": "Ta‘izz"
   },
   "71137": {
-    "fetched_at": "2026-09-23T01:52:55.411Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Sanaa",
     "country": "Yemen",
     "admin1": "Amanat Alasimah"
@@ -1422,7 +1422,7 @@
     "admin1": "Nabatieh"
   },
   "280425": {
-    "fetched_at": "2026-12-30T12:21:14.370Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Aley",
     "country": "Lebanon",
     "admin1": "Mount Lebanon"
@@ -2862,7 +2862,7 @@
     "admin1": "Moscow"
   },
   "538560": {
-    "fetched_at": "2026-08-30T18:50:29.294Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Kursk",
     "country": "Russia",
     "admin1": "Kursk Oblast"
@@ -5991,7 +5991,7 @@
     "admin1": "Uttar Pradesh"
   },
   "1257542": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Sambalpur",
     "country": "India",
     "admin1": "Odisha"
@@ -13059,7 +13059,7 @@
     "admin1": "Guangxi"
   },
   "1799962": {
-    "fetched_at": "2026-12-14T05:56:07.799Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Nanjing",
     "country": "China",
     "admin1": "Jiangsu"
@@ -18758,7 +18758,7 @@
     "admin1": "Relizane Province"
   },
   "2485801": {
-    "fetched_at": "2026-12-16T19:10:23.738Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Ouargla",
     "country": "Algeria",
     "admin1": "Ouargla Province"
@@ -18800,7 +18800,7 @@
     "admin1": "Khenchela Province"
   },
   "2492913": {
-    "fetched_at": "2026-12-17T07:49:23.678Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Jijel",
     "country": "Algeria",
     "admin1": "Jijel Province"
@@ -21314,7 +21314,7 @@
     "admin1": "Silesia"
   },
   "3100946": {
-    "fetched_at": "2026-10-14T05:31:14.630Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Częstochowa",
     "country": "Poland",
     "admin1": "Silesia"
@@ -22982,7 +22982,7 @@
     "admin1": "Mato Grosso"
   },
   "3451055": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Rio Verde",
     "country": "Brazil",
     "admin1": "Goiás"
@@ -23840,7 +23840,7 @@
     "admin1": "São Paulo"
   },
   "3467978": {
-    "fetched_at": "2026-08-30T15:07:58.039Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Cambé",
     "country": "Brazil",
     "admin1": "Paraná"
@@ -24266,7 +24266,7 @@
     "admin1": "México"
   },
   "3515463": {
-    "fetched_at": "2026-10-04T12:53:13.813Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Tláhuac",
     "country": "Mexico",
     "admin1": "Mexico City"
@@ -24956,7 +24956,7 @@
     "admin1": "Estado Trujillo"
   },
   "3625549": {
-    "fetched_at": "2026-05-25T03:38:47.998Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Valencia",
     "country": "Venezuela",
     "admin1": "Carabobo"
@@ -24974,7 +24974,7 @@
     "admin1": "Aragua"
   },
   "3626219": {
-    "fetched_at": "2026-09-04T18:35:10.663Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Tinaquillo",
     "country": "Venezuela",
     "admin1": "Cojedes"
@@ -30913,7 +30913,7 @@
     "admin1": "Bucharest"
   },
   "11048323": {
-    "fetched_at": "2026-09-23T06:48:32.331Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Sector 6",
     "country": "Romania",
     "admin1": "Bucharest"
@@ -32133,7 +32133,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-30T12:21:14.370Z",
+    "fetched_at": "2026-12-30T19:56:27.098Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
