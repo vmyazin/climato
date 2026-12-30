@@ -1422,7 +1422,7 @@
     "admin1": "Nabatieh"
   },
   "280425": {
-    "fetched_at": "2026-08-31T08:55:39.184Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Aley",
     "country": "Lebanon",
     "admin1": "Mount Lebanon"
@@ -4212,7 +4212,7 @@
     "admin1": "Gauteng"
   },
   "964315": {
-    "fetched_at": "2026-10-24T02:02:19.465Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Mokopane",
     "country": "South Africa",
     "admin1": "Limpopo"
@@ -4362,7 +4362,7 @@
     "admin1": "Mpumalanga"
   },
   "1005646": {
-    "fetched_at": "2026-12-15T17:05:47.979Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "eMbalenhle",
     "country": "South Africa",
     "admin1": "Mpumalanga"
@@ -4546,6 +4546,12 @@
     "name": "Toliara",
     "country": "Madagascar",
     "admin1": "Atsimo-Andrefana Region"
+  },
+  "1062663": {
+    "fetched_at": "2026-12-30T12:21:14.370Z",
+    "name": "Mahajanga",
+    "country": "Madagascar",
+    "admin1": "Boeny Region"
   },
   "1064890": {
     "fetched_at": "2026-12-06T18:19:24.506Z",
@@ -6513,7 +6519,7 @@
     "admin1": "Gujarat"
   },
   "1262801": {
-    "fetched_at": "2026-08-31T08:55:39.184Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Morādābād",
     "country": "India",
     "admin1": "Uttar Pradesh"
@@ -9441,7 +9447,7 @@
     "admin1": "Dong Thap"
   },
   "1580410": {
-    "fetched_at": "2026-10-09T20:21:40.660Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Ha Long",
     "country": "Vietnam",
     "admin1": "Quảng Ninh"
@@ -10011,7 +10017,7 @@
     "admin1": "Banten"
   },
   "1627610": {
-    "fetched_at": "2026-08-30T05:57:18.306Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Sepatan",
     "country": "Indonesia",
     "admin1": "West Java"
@@ -10365,10 +10371,10 @@
     "admin1": "Jambi"
   },
   "1642911": {
-    "fetched_at": "2026-05-25T03:11:05.075Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Jakarta",
     "country": "Indonesia",
-    "admin1": "Jakarta"
+    "admin1": "Jakarta Special Capital Region"
   },
   "1643078": {
     "fetched_at": "2026-09-23T12:20:29.442Z",
@@ -14235,7 +14241,7 @@
     "admin1": "Anhui"
   },
   "1816670": {
-    "fetched_at": "2026-12-21T23:18:00.226Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Beijing",
     "country": "China",
     "admin1": "Beijing Municipality"
@@ -14485,7 +14491,7 @@
     "admin1": "Gyeongsangbuk-do"
   },
   "1841811": {
-    "fetched_at": "2026-09-03T11:45:25.488Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Gwangju",
     "country": "South Korea",
     "admin1": "Gwangju"
@@ -16935,7 +16941,7 @@
     "admin1": "Chiba"
   },
   "2113126": {
-    "fetched_at": "2026-10-13T21:34:55.272Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Akita",
     "country": "Japan",
     "admin1": "Akita"
@@ -21266,7 +21272,7 @@
     "admin1": "Silesia"
   },
   "3096880": {
-    "fetched_at": "2026-12-14T23:46:31.435Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Kalisz",
     "country": "Poland",
     "admin1": "Greater Poland"
@@ -22388,7 +22394,7 @@
     "admin1": "Pernambuco"
   },
   "3404817": {
-    "fetched_at": "2026-09-23T01:52:55.411Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Breves",
     "country": "Brazil",
     "admin1": "Pará"
@@ -24590,7 +24596,7 @@
     "admin1": "Sancti Spíritus Province"
   },
   "3544091": {
-    "fetched_at": "2026-12-07T09:05:55.216Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Pinar del Río",
     "country": "Cuba",
     "admin1": "Provincia de Pinar del Río"
@@ -29804,7 +29810,7 @@
     "admin1": "Uttar Pradesh"
   },
   "6956647": {
-    "fetched_at": "2026-09-09T05:24:22.974Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Boyeros",
     "country": "Cuba",
     "admin1": "Havana"
@@ -29822,7 +29828,7 @@
     "admin1": "Mexico City"
   },
   "6957690": {
-    "fetched_at": "2026-12-17T07:49:23.678Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Lat Krabang",
     "country": "Thailand",
     "admin1": "Bangkok"
@@ -32127,7 +32133,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-25T09:35:03.364Z",
+    "fetched_at": "2026-12-30T12:21:14.370Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
