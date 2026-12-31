@@ -5583,7 +5583,7 @@
     "admin1": "Telangana"
   },
   "1253084": {
-    "fetched_at": "2026-09-01T23:35:59.499Z",
+    "fetched_at": "2026-12-31T21:36:01.984Z",
     "name": "Vizianagaram",
     "country": "India",
     "admin1": "Andhra Pradesh"
@@ -7053,7 +7053,7 @@
     "admin1": "Madhya Pradesh"
   },
   "1269771": {
-    "fetched_at": "2026-08-26T13:42:35.788Z",
+    "fetched_at": "2026-12-31T21:36:01.984Z",
     "name": "Imphal",
     "country": "India",
     "admin1": "Manipur"
@@ -14437,7 +14437,7 @@
     "admin1": "Jeollanam-do"
   },
   "1835848": {
-    "fetched_at": "2026-12-16T08:10:30.988Z",
+    "fetched_at": "2026-12-31T21:36:01.984Z",
     "name": "Seoul",
     "country": "South Korea",
     "admin1": "Seoul"
@@ -18099,7 +18099,7 @@
     "admin1": "Lagos"
   },
   "2338325": {
-    "fetched_at": "2026-10-13T21:34:55.272Z",
+    "fetched_at": "2026-12-31T21:36:01.984Z",
     "name": "Ikare",
     "country": "Nigeria",
     "admin1": "Ondo State"
@@ -32145,7 +32145,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-31T15:48:18.902Z",
+    "fetched_at": "2026-12-31T21:36:01.984Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
