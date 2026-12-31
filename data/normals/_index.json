@@ -6759,7 +6759,7 @@
     "admin1": "Rajasthan"
   },
   "1266489": {
-    "fetched_at": "2026-09-03T15:15:27.356Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Kishanganj",
     "country": "India",
     "admin1": "Bihar"
@@ -11601,7 +11601,7 @@
     "admin1": "Negeri Sembilan"
   },
   "1734821": {
-    "fetched_at": "2026-12-16T08:10:30.988Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Sepang",
     "country": "Malaysia",
     "admin1": "Selangor"
@@ -17505,7 +17505,7 @@
     "admin1": "Lisbon District"
   },
   "2267095": {
-    "fetched_at": "2026-12-16T08:10:30.988Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Leiria",
     "country": "Portugal",
     "admin1": "Leiria District"
@@ -17565,7 +17565,7 @@
     "admin1": "Savanes District"
   },
   "2288829": {
-    "fetched_at": "2026-09-04T23:27:11.474Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Gagnoa",
     "country": "Ivory Coast",
     "admin1": "Goh-Djiboua"
@@ -20060,7 +20060,7 @@
     "admin1": "Porto District"
   },
   "2740637": {
-    "fetched_at": "2026-12-16T08:10:30.988Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Coimbra",
     "country": "Portugal",
     "admin1": "Coimbra District"
@@ -20570,7 +20570,7 @@
     "admin1": "North Rhine-Westphalia"
   },
   "2879139": {
-    "fetched_at": "2026-05-02T22:03:13.315Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Leipzig",
     "country": "Germany",
     "admin1": "Saxony"
@@ -29960,7 +29960,7 @@
     "admin1": "Maharashtra"
   },
   "7279741": {
-    "fetched_at": "2026-10-04T17:06:51.466Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Vapi",
     "country": "India",
     "admin1": "Gujarat"
@@ -32046,7 +32046,7 @@
     "admin1": "Luhansk Oblast"
   },
   "13607717": {
-    "fetched_at": "2026-10-15T19:28:54.216Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Kovpakivskyi",
     "country": "Ukraine",
     "admin1": "Sumy"
@@ -32133,7 +32133,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-30T19:56:27.098Z",
+    "fetched_at": "2026-12-31T00:43:59.320Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
