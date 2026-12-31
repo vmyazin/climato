@@ -6987,7 +6987,7 @@
     "admin1": "Maharashtra"
   },
   "1269407": {
-    "fetched_at": "2026-08-30T18:50:29.294Z",
+    "fetched_at": "2026-12-31T07:29:01.058Z",
     "name": "Jalgaon",
     "country": "India",
     "admin1": "Maharashtra"
@@ -8019,7 +8019,7 @@
     "admin1": "West Bengal"
   },
   "1277599": {
-    "fetched_at": "2026-10-23T12:59:59.662Z",
+    "fetched_at": "2026-12-31T07:29:01.058Z",
     "name": "Balasore",
     "country": "India",
     "admin1": "Odisha"
@@ -13045,6 +13045,12 @@
     "name": "Nantong",
     "country": "China",
     "admin1": "Jiangsu"
+  },
+  "1799823": {
+    "fetched_at": "2026-12-31T07:29:01.058Z",
+    "name": "Nanqiao",
+    "country": "China",
+    "admin1": "Shanghai Municipality"
   },
   "1799846": {
     "fetched_at": "2026-12-16T08:10:30.988Z",
@@ -30457,7 +30463,7 @@
     "admin1": "Yunnan"
   },
   "8519916": {
-    "fetched_at": "2026-10-28T06:22:34.042Z",
+    "fetched_at": "2026-12-31T07:29:01.058Z",
     "name": "Obolon",
     "country": "Ukraine",
     "admin1": "Kyiv City"
@@ -31728,7 +31734,7 @@
     "admin1": "Kuala Lumpur"
   },
   "13118362": {
-    "fetched_at": "2026-12-16T19:10:23.738Z",
+    "fetched_at": "2026-12-31T07:29:01.058Z",
     "name": "Bukit Jalil",
     "country": "Malaysia",
     "admin1": "Kuala Lumpur"
@@ -32133,7 +32139,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-31T00:43:59.320Z",
+    "fetched_at": "2026-12-31T07:29:01.058Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
