@@ -108,7 +108,7 @@
     "admin1": "Muhafazat Hadramaout"
   },
   "79415": {
-    "fetched_at": "2026-08-30T10:57:58.788Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Al Hudaydah",
     "country": "Yemen",
     "admin1": "Al Hudaydah Governorate"
@@ -1308,7 +1308,7 @@
     "admin1": "Western Region"
   },
   "233312": {
-    "fetched_at": "2026-09-19T23:40:00.767Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Hoima",
     "country": "Uganda",
     "admin1": "Western Region"
@@ -2915,6 +2915,12 @@
     "country": "Russia",
     "admin1": "Kirov Oblast"
   },
+  "549479": {
+    "fetched_at": "2026-12-31T15:48:18.902Z",
+    "name": "Khoroshëvo-Mnevniki",
+    "country": "Russia",
+    "admin1": "Moscow"
+  },
   "550280": {
     "fetched_at": "2026-08-30T21:40:12.777Z",
     "name": "Khimki",
@@ -4164,7 +4170,7 @@
     "admin1": "Gauteng"
   },
   "954013": {
-    "fetched_at": "2026-09-18T10:05:40.839Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Soshanguve",
     "country": "South Africa",
     "admin1": "Gauteng"
@@ -4386,7 +4392,7 @@
     "admin1": "Gauteng"
   },
   "1015621": {
-    "fetched_at": "2026-08-30T23:56:54.107Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Brits",
     "country": "South Africa",
     "admin1": "North West"
@@ -7011,7 +7017,7 @@
     "admin1": "Telangana"
   },
   "1269578": {
-    "fetched_at": "2026-12-15T17:05:47.979Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Jagdalpur",
     "country": "India",
     "admin1": "Chhattisgarh"
@@ -8379,7 +8385,7 @@
     "admin1": "Lumbini Province"
   },
   "1283582": {
-    "fetched_at": "2026-10-04T20:30:51.663Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Biratnagar",
     "country": "Nepal",
     "admin1": "Koshi"
@@ -11109,7 +11115,7 @@
     "admin1": "Calabarzon"
   },
   "1706684": {
-    "fetched_at": "2026-12-17T07:49:23.678Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Libertad",
     "country": "Philippines",
     "admin1": "Caraga"
@@ -14497,7 +14503,7 @@
     "admin1": "Gyeongsangbuk-do"
   },
   "1841811": {
-    "fetched_at": "2026-12-30T12:21:14.370Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Gwangju",
     "country": "South Korea",
     "admin1": "Gwangju"
@@ -20576,7 +20582,7 @@
     "admin1": "North Rhine-Westphalia"
   },
   "2879139": {
-    "fetched_at": "2026-12-31T00:43:59.320Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Leipzig",
     "country": "Germany",
     "admin1": "Saxony"
@@ -26090,7 +26096,7 @@
     "admin1": "Valparaiso"
   },
   "3868626": {
-    "fetched_at": "2026-12-07T09:05:55.216Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Valparaíso",
     "country": "Chile",
     "admin1": "Valparaiso"
@@ -26522,7 +26528,7 @@
     "admin1": "Baja California Sur"
   },
   "3988086": {
-    "fetched_at": "2026-12-20T07:11:29.851Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Saltillo",
     "country": "Mexico",
     "admin1": "Coahuila"
@@ -30110,7 +30116,7 @@
     "admin1": "Hunan"
   },
   "7334948": {
-    "fetched_at": "2026-09-15T05:51:42.741Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Sukawati",
     "country": "Indonesia",
     "admin1": "Bali"
@@ -30895,7 +30901,7 @@
     "admin1": "Bucharest"
   },
   "11048318": {
-    "fetched_at": "2026-09-15T15:17:27.426Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Sector 2",
     "country": "Romania",
     "admin1": "Bucharest"
@@ -32139,7 +32145,7 @@
     "country": "Egypt"
   },
   "reykjavik": {
-    "fetched_at": "2026-12-31T07:29:01.058Z",
+    "fetched_at": "2026-12-31T15:48:18.902Z",
     "name": "Reykjavík",
     "country": "Iceland"
   },
